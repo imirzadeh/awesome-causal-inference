@@ -57,3 +57,4 @@ The goal of this list is to serve a starting point for getting familiar with cau
 3. [Causal ML: A Package for Uplift Modeling and Causal Inference with ML (Python)](https://github.com/uber/causalml)
 4. [CausalNex: A toolkit for causal reasoning with Bayesian Networks (Python)](https://github.com/quantumblacklabs/causalnex)
 5. [pgmpy: Python Library for learning (Structure and Parameter) and inference (Statistical and Causal) in Bayesian Networks](https://github.com/pgmpy/pgmpy)
+6. [causal-automata: GPU-accelerated causal discovery library using synchronous cellular automata in JAX/XLA (Python)](https://github.com/kazuyamagiwa/causal-automata)
